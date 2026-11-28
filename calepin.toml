@@ -35,7 +35,7 @@ content-dir = "."
 # aria-label = "Google Scholar"
 
 [[menus.social]]
-target = "https://github.com/Daniil-Chovgan/SAI_Lab_1"
+target = "https://github.com/Daniil-Chovgan/SAI_Lab_1-2"
 label = "{icon:github}"
 aria-label = "GitHub"
 
