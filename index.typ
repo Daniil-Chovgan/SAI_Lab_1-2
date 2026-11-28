@@ -1,7 +1,7 @@
 #import "/.calepin/calepin.typ" as calepin
 
-#set document(title: [ЛБ-1 Разведочный анализ данных (EDA) с Pandas и Matplotlib.])
-#metadata((title: "ЛБ-1 Разведочный анализ данных (EDA) с Pandas и Matplotlib.", translation_key: "start")) <website-metadata>
+#set document(title: [ЛБ-1-2 Решение задачи регрессии с применением машинного обучения.])
+#metadata((title: "ЛБ-1-2 ЛБ-1-2 Решение задачи регрессии с применением машинного обучения.", translation_key: "start")) <website-metadata>
 
 #calepin.setup(
   echo: true,
